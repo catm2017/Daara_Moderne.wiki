@@ -1,1 +1,2 @@
-Welcome to the Daara_Moderne wiki!
+Le projet Daara_Moderne vise à améliorer la gestion administration au niveau de l'éducation dans un périmètre bien déterminé
+:du maternel au secondaire.Ce projet réserve une partie importante à la modernisation des instituts islamiques authentiques que sont les Daaras.
